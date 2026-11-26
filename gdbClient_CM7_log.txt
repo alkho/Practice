@@ -1,0 +1,632 @@
+2026-11-20, 18:58:11.312 UTC
+[18:58:11.313 UTC] From client: initialize({"clientID":"vscode","clientName":"Visual Studio Code","adapterID":"stlinkgdbtarget","pathFormat":"path","linesStartAt1":true,"columnsStartAt1":true,"supportsVariableType":true,"supportsVariablePaging":true,"supportsRunInTerminalRequest":true,"locale":"en","supportsProgressReporting":true,"supportsInvalidatedEvent":true,"supportsMemoryReferences":true,"supportsArgsCanBeInterpretedByShell":true,"supportsMemoryEvent":true,"supportsStartDebuggingRequest":true,"supportsANSIStyling":true})
+[18:58:11.313 UTC] To client: {"seq":0,"type":"response","request_seq":1,"command":"initialize","success":true,"body":{"supportsEvaluateForHovers":true,"supportsConfigurationDoneRequest":true,"supportsSetVariable":true,"supportsConditionalBreakpoints":true,"supportsHitConditionalBreakpoints":true,"supportsLogPoints":true,"supportsFunctionBreakpoints":true,"supportsDisassembleRequest":true,"supportsReadMemoryRequest":true,"supportsWriteMemoryRequest":true,"supportsSteppingGranularity":true}}
+[18:58:11.313 UTC] From client: launch({"type":"stlinkgdbtarget","request":"launch","name":"STM32: Flash Cortex-M7","origin":"snippet","cwd":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice","preLaunchTask":"Wait for ST-Link","preBuild":"${command:st-stm32-ide-debug-launch.build}","gdb":"C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gdb.EXE","deviceName":"STM32H745XIH3","deviceCore":"Cortex-M7","runEntry":"main","verbose":true,"logFile":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice/gdbClient_CM7_log.txt","serverExe":"ST-LINK_gdbserver.exe","serverHost":"127.0.0.1","serverPort":"61236","serverPendingHaltTimeout":"5","serverCwd":"C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin","serverCubeProgPath":"C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin","serverHaltAllCores":false,"imagesAndSymbols":[{"imageFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf","symbolFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf"}],"__configurationTarget":6,"__sessionId":"1d4c8d99-fbcb-4e49-a319-d63f7789c1bd"})
+[18:58:11.313 UTC] From Debug Session: start Launch Sequence
+[18:58:11.720 UTC] From Debug Session: Step pre-build
+[18:58:11.720 UTC] From Debug Session: Step validate debug configuration
+[18:58:11.954 UTC] From Debug Session: Step ST-Link device check
+[18:58:11.954 UTC] From Debug Session: Step start STLink GDB Server
+[18:58:11.954 UTC] GDB Server command line executed: C:\ST\STM32CubeCLT_1.22.0\STLink-gdb-server\bin\ST-LINK_gdbserver.exe -cp C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin -k -d -m 0 --pend-halt-timeout 5 -p 61236 -l 1
+[18:58:11.974 UTC] From Debug Session: Step check genuine ST device
+[18:58:11.974 UTC] From Debug Session: Step start RTOS Proxie(s)
+[18:58:11.974 UTC] From Debug Session: Step start gdb client debug
+[18:58:11.987 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"\r\n\r\nSTMicroelectronics ST-LINK GDB server. Version 7.14.0\r\nCopyright (c) 2026, STMicroelectronics. All rights reserved.\r\n\r\nStarting server with the following options:\r\n        Persistent Mode            : Disabled\r\n        Logging Level              : 1\r\n        Listen Port Number         : 61236\r\n        Status Refresh Delay       : 15s\r\n        Verbose Mode               : Disabled\r\n        SWD Debug                  : Enabled\r\n        InitWhile                  : Enabled\r\n\r\n"}}
+[18:58:11.998 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"ST-LINK firmware update available. Upgrade the ST-LINK firmware using the upgrade tool.\r\n"}}
+[18:58:12.030 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Waiting for debugger connection...\r\n"}}
+[18:58:12.080 UTC] GDB notify async: thread-group-added,id="i1"
+[18:58:12.080 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"GNU gdb (GNU Tools for STM32 14.3.rel1.20251027-0700) 15.2.90.20241229-git\n"}}
+[18:58:12.080 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Copyright (C) 2024 Free Software Foundation, Inc.\n"}}
+[18:58:12.080 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>\nThis is free software: you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law."}}
+[18:58:12.080 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"\nType \"show copying\" and \"show warranty\" for details.\n"}}
+[18:58:12.080 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"This GDB was configured as \"--host=x86_64-w64-mingw32 --target=arm-none-eabi\".\n"}}
+[18:58:12.081 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Type \"show configuration\" for configuration details.\n"}}
+[18:58:12.081 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"For bug reporting instructions, please see:\n"}}
+[18:58:12.081 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"<https://www.gnu.org/software/gdb/bugs/>.\n"}}
+[18:58:12.081 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Find the GDB manual and other documentation resources online at:\n    <"}}
+[18:58:12.081 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"http://www.gnu.org/software/gdb/documentation/>.\n\n"}}
+[18:58:12.081 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"For help, type \"help\".\n"}}
+[18:58:12.081 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Type \"apropos word\" to search for commands related to \"word\".\n"}}
+[18:58:12.081 UTC] GDB command: 0 -gdb-set non-stop off
+[18:58:12.100 UTC] GDB result: 0 done
+[18:58:12.101 UTC] GDB command: 1 -gdb-set mi-async on
+[18:58:12.116 UTC] GDB result: 1 done
+[18:58:12.116 UTC] From Debug Session: Step load program
+[18:58:12.117 UTC] GDB command: 2 -file-exec-and-symbols "C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf"
+[18:58:12.138 UTC] GDB result: 2 done
+[18:58:12.138 UTC] From Debug Session: Step load symbols (STLink adapter)
+[18:58:12.139 UTC] GDB command: 3 -enable-pretty-printing
+[18:58:12.148 UTC] GDB result: 3 done
+[18:58:12.148 UTC] From Debug Session: Step load symbols C:\Users\angus\OneDrive\Our Files\Coding Interview\Practice\CM7\build\Practice_CM7.elf (STLink adapter)
+[18:58:12.148 UTC] GDB command: 4 add-symbol-file "C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf" 
+[18:58:12.164 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"add-symbol-file \"C:\\\\Users\\\\angus\\\\OneDrive\\\\Our Files\\\\Coding Interview\\\\Practice\\\\CM7\\\\build\\\\Practice_CM7.elf\" \n"}}
+[18:58:12.164 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"add symbol table from file \"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf\"\n"}}
+[18:58:12.164 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"(y or n) [answered Y; input not from terminal]\n"}}
+[18:58:12.164 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Reading symbols from C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf...\n"}}
+[18:58:12.164 UTC] GDB result: 4 done
+[18:58:12.164 UTC] From Debug Session: Step connect to target
+[18:58:12.164 UTC] GDB command: 5 -target-select remote 127.0.0.1:61236
+[18:58:12.181 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Debugger connected\r\n"}}
+[18:58:12.183 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Waiting for debugger connection...\r\n"}}
+[18:58:12.234 UTC] GDB notify async: thread-group-started,id="i1",pid="42000"
+[18:58:12.234 UTC] GDB notify async: thread-created,id="1",group-id="i1"
+[18:58:12.272 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"HAL_MspInit () at C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/stm32h7xx_hal_msp.c:63\n"}}
+[18:58:12.272 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"63\t{\n"}}
+[18:58:12.272 UTC] GDB exec async: stopped,frame={addr="0x08003bc8",func="HAL_MspInit",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/stm32h7xx_hal_msp.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\stm32h7xx_hal_msp.c",line="63",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:12.272 UTC] GDB result: 5 connected
+[18:58:12.272 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"console","output":"connected to remote target 127.0.0.1:61236"}}
+[18:58:12.273 UTC] From Debug Session: Step apply reset strategy
+[18:58:12.273 UTC] From Debug Session: Step execute init commands
+[18:58:12.273 UTC] GDB command: 6 tbreak main
+[18:58:12.290 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"tbreak main\n"}}
+[18:58:12.348 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Temporary breakpoint 1 at 0x80038b0: file C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c, line 92.\n"}}
+[18:58:12.348 UTC] GDB notify async: breakpoint-created,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x080038b0",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="92",thread-groups=["i1"],times="0",original-location="main"}
+[18:58:12.348 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Note: automatically using hardware breakpoints for read-only addresses.\n"}}
+[18:58:12.348 UTC] GDB result: 6 done
+[18:58:12.348 UTC] From Debug Session: Step load images
+[18:58:12.349 UTC] GDB command: 7 load "C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf" 
+[18:58:12.367 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"load \"C:\\\\Users\\\\angus\\\\OneDrive\\\\Our Files\\\\Coding Interview\\\\Practice\\\\CM7\\\\build\\\\Practice_CM7.elf\" \n"}}
+[18:58:12.368 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Loading section .isr_vector, size 0x298 lma 0x8000000\n"}}
+[18:58:12.368 UTC] GDB status async: download,{section=".isr_vector",section-size="664",total-size="2109476"}
+[18:58:12.369 UTC] GDB status async: download,{section=".isr_vector",section-sent="664",section-size="664",total-sent="664",total-size="2109476"}
+[18:58:12.369 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Loading section .text, size 0x6140 lma 0x8000298\n"}}
+[18:58:12.372 UTC] GDB status async: download,{section=".text",section-size="24896",total-size="2109476"}
+[18:58:12.375 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Loading section .rodata, size 0x1b00 lma 0x80063d8\n"}}
+[18:58:12.377 UTC] GDB status async: download,{section=".rodata",section-size="6912",total-size="2109476"}
+[18:58:12.377 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Loading section .init_array, size 0x4 lma 0x8007ed8\n"}}
+[18:58:12.377 UTC] GDB status async: download,{section=".init_array",section-size="4",total-size="2109476"}
+[18:58:12.377 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Loading section .fini_array, size 0x4 lma 0x8007edc\n"}}
+[18:58:12.377 UTC] GDB status async: download,{section=".fini_array",section-size="4",total-size="2109476"}
+[18:58:12.377 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Loading section .data, size 0x18 lma 0x8007ee0\n"}}
+[18:58:12.377 UTC] GDB status async: download,{section=".data",section-size="24",total-size="2109476"}
+[18:58:12.489 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"      -------------------------------------------------------------------\r\n                       STM32CubeProgrammer v2.23.0                  \r\n"}}
+[18:58:12.489 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"      -------------------------------------------------------------------\r\n\r\n"}}
+[18:58:12.497 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"\r\n\r\n"}}
+[18:58:12.497 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Log output file:   C:\\Users\\angus\\AppData\\Local\\Temp\\STM32CubeProgrammer_a41572.log\r\n"}}
+[18:58:12.544 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"ST-LINK SN  : 002000263433510937363934\r\n"}}
+[18:58:12.544 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"ST-LINK FW  : V3J3M2\r\n"}}
+[18:58:12.544 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Board       : STM32H745I-DK\r\n"}}
+[18:58:12.544 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Voltage     : 3.29V\r\n"}}
+[18:58:12.551 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"SWD freq    : 8000 KHz\r\n"}}
+[18:58:12.551 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Connect mode: Under Reset\r\nReset mode  : Hardware reset\r\n"}}
+[18:58:12.553 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Device ID   : 0x450\r\n"}}
+[18:58:12.554 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Revision ID : Rev V\r\n"}}
+[18:58:12.578 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Device name : STM32H7xx\r\n"}}
+[18:58:12.579 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"NVM size    : 2 MBytes\r\n"}}
+[18:58:12.579 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Device type : MCU\r\n"}}
+[18:58:12.579 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Device CPU  : Cortex-M7/M4\r\n"}}
+[18:58:12.579 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"BL Version  : 0x91\r\n"}}
+[18:58:12.581 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"\r\n"}}
+[18:58:12.587 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"\r\n\r\n"}}
+[18:58:12.587 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Opening and parsing file: ST-LINK_GDB_server_a41572.srec\r\n"}}
+[18:58:12.587 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"\r\n\r\nMemory Programming ...\r\n"}}
+[18:58:12.587 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"  File          : ST-LINK_GDB_server_a41572.srec\r\n"}}
+[18:58:12.588 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"  Size          : 31.74 KB \r\n  Address       : 0x08000000\r\n"}}
+[18:58:12.589 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"\r\n\r\n"}}
+[18:58:12.589 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Erasing memory corresponding to segment 0:\r\n"}}
+[18:58:12.603 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Erasing internal memory sector 0\r\n"}}
+[18:58:13.472 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Download in Progress:\r\n"}}
+[18:58:13.623 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"\r\n\r\nFile download complete\r\n"}}
+[18:58:13.623 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Time elapsed during download operation: 00:00:01.034\r\n"}}
+[18:58:13.659 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"ST-LINK firmware update available. Upgrade the ST-LINK firmware using the upgrade tool.\r\n"}}
+[18:58:13.683 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Start address 0x08003bfc, load size 32504\n"}}
+[18:58:13.684 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Transfer rate: 24 KB/sec, 4643 bytes/write.\n"}}
+[18:58:13.684 UTC] GDB result: 7 done
+[18:58:13.685 UTC] From Debug Session: Step register post programming
+[18:58:13.686 UTC] GDB command: 8 set *(int *)0xE000ED14=*(int *)0xE000ED14|0x10
+[18:58:13.709 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"set *(int *)0xE000ED14=*(int *)0xE000ED14|0x10\n"}}
+[18:58:13.714 UTC] GDB notify async: memory-changed,thread-group="i1",addr="0xe000ed14",len="0x4"
+[18:58:13.717 UTC] GDB result: 8 done
+[18:58:13.717 UTC] GDB command: 9 set *(int *)0xE000EDFC=*(int *)0xE000EDFC|0x7f0
+[18:58:13.741 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"set *(int *)0xE000EDFC=*(int *)0xE000EDFC|0x7f0\n"}}
+[18:58:13.742 UTC] GDB notify async: memory-changed,thread-group="i1",addr="0xe000edfc",len="0x4"
+[18:58:13.745 UTC] GDB result: 9 done
+[18:58:13.745 UTC] GDB command: 10 set *(unsigned int *)0x5c001004|=0x600000
+[18:58:13.745 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"set *(unsigned int *)0x5c001004|=0x600000\n"}}
+[18:58:13.747 UTC] GDB notify async: memory-changed,thread-group="i1",addr="0x5c001004",len="0x4"
+[18:58:13.750 UTC] GDB result: 10 done
+[18:58:13.750 UTC] GDB command: 11 set *(unsigned int *)0x5c001004|=0x3f
+[18:58:13.773 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"set *(unsigned int *)0x5c001004|=0x3f\n"}}
+[18:58:13.774 UTC] GDB notify async: memory-changed,thread-group="i1",addr="0x5c001004",len="0x4"
+[18:58:13.777 UTC] GDB result: 11 done
+[18:58:13.777 UTC] GDB command: 12 set *(unsigned int *)0x5c001034|=0x40
+[18:58:13.788 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"set *(unsigned int *)0x5c001034|=0x40\n"}}
+[18:58:13.790 UTC] GDB notify async: memory-changed,thread-group="i1",addr="0x5c001034",len="0x4"
+[18:58:13.793 UTC] GDB result: 12 done
+[18:58:13.793 UTC] GDB command: 13 set *(unsigned int *)0x5c00103c|=0x800
+[18:58:13.804 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"set *(unsigned int *)0x5c00103c|=0x800\n"}}
+[18:58:13.805 UTC] GDB notify async: memory-changed,thread-group="i1",addr="0x5c00103c",len="0x4"
+[18:58:13.808 UTC] GDB result: 13 done
+[18:58:13.808 UTC] GDB command: 14 set *(unsigned int *)0x5c001054|=0xc0000
+[18:58:13.820 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"set *(unsigned int *)0x5c001054|=0xc0000\n"}}
+[18:58:13.821 UTC] GDB notify async: memory-changed,thread-group="i1",addr="0x5c001054",len="0x4"
+[18:58:13.824 UTC] GDB result: 14 done
+[18:58:13.824 UTC] From Debug Session: Step pre run commands
+[18:58:13.824 UTC] From Debug Session: Step start gdb client for live watch (ST-Link adapter)
+[18:58:13.919 UTC] GDB notify async: thread-group-added,id="i1"
+[18:58:13.919 UTC] GDB command: 0 -gdb-set non-stop off
+[18:58:13.919 UTC] GDB result: 0 done
+[18:58:13.919 UTC] GDB command: 1 -gdb-set mi-async on
+[18:58:13.931 UTC] GDB result: 1 done
+[18:58:13.931 UTC] GDB command: 2 interpreter-exec console "set stack-cache off"
+[18:58:13.946 UTC] GDB notify async: cmd-param-changed,param="stack-cache",value="off"
+[18:58:13.946 UTC] GDB result: 2 done
+[18:58:13.946 UTC] GDB command: 3 interpreter-exec console "set remote interrupt-on-connect off"
+[18:58:13.962 UTC] GDB result: 3 done
+[18:58:13.962 UTC] From Debug Session: Step load symbols for live watch (ST-Link adapter)
+[18:58:13.962 UTC] GDB command: 4 -enable-pretty-printing
+[18:58:13.977 UTC] GDB result: 4 done
+[18:58:13.977 UTC] From Debug Session: Step load symbols C:\Users\angus\OneDrive\Our Files\Coding Interview\Practice\CM7\build\Practice_CM7.elf (STLink adapter)
+[18:58:13.977 UTC] GDB command: 5 add-symbol-file "C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf" 
+[18:58:13.998 UTC] GDB result: 5 done
+[18:58:13.998 UTC] From Debug Session: Step connect to target for live watch (ST-Link adapter)
+[18:58:13.998 UTC] GDB command: 6 -target-select remote 127.0.0.1:61236
+[18:58:14.011 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Debugger connected\r\n"}}
+[18:58:14.011 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Waiting for debugger connection...\r\n"}}
+[18:58:14.035 UTC] GDB notify async: thread-group-started,id="i1",pid="42000"
+[18:58:14.036 UTC] GDB notify async: thread-created,id="1",group-id="i1"
+[18:58:14.044 UTC] GDB exec async: stopped,frame={addr="0x08003bfc",func="Reset_Handler",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Startup\\startup_stm32h745xx_CM7.s",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Startup\\startup_stm32h745xx_CM7.s",line="61",arch="arm"},thread-id="1",stopped-threads="all",core="0"
+[18:58:14.045 UTC] GDB result: 6 connected
+[18:58:14.045 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"console","output":"connected to remote target 127.0.0.1:61236"}}
+[18:58:14.045 UTC] To client: {"seq":0,"type":"event","event":"liveWatchStatus","body":{"enabled":true}}
+[18:58:14.046 UTC] From Debug Session: Step initialized request
+[18:58:14.046 UTC] To client: {"seq":0,"type":"event","event":"initialized"}
+[18:58:14.046 UTC] To client: {"seq":0,"type":"response","request_seq":2,"command":"launch","success":true}
+[18:58:14.046 UTC] To client: {"seq":0,"type":"event","event":"STDebugConfiguration","body":{"args":{"type":"stlinkgdbtarget","request":"launch","name":"STM32: Flash Cortex-M7","origin":"snippet","cwd":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice","preLaunchTask":"Wait for ST-Link","preBuild":"${command:st-stm32-ide-debug-launch.build}","gdb":"C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gdb.EXE","deviceName":"STM32H745XIH3","deviceCore":"Cortex-M7","runEntry":"main","verbose":true,"logFile":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice/gdbClient_CM7_log.txt","serverExe":"ST-LINK_gdbserver.exe","serverHost":"127.0.0.1","serverPort":"61236","serverPendingHaltTimeout":"5","serverCwd":"C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin","serverCubeProgPath":"C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin","serverHaltAllCores":false,"imagesAndSymbols":[{"imageFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf","symbolFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf"}],"__configurationTarget":6,"__sessionId":"1d4c8d99-fbcb-4e49-a319-d63f7789c1bd","__pid":23580,"__initialConfig":{"type":"stlinkgdbtarget","request":"launch","name":"STM32: Flash Cortex-M7","origin":"snippet","cwd":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice","preLaunchTask":"Wait for ST-Link","preBuild":"${command:st-stm32-ide-debug-launch.build}","gdb":"C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gdb.EXE","deviceName":"STM32H745XIH3","deviceCore":"Cortex-M7","runEntry":"main","verbose":true,"logFile":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice/gdbClient_CM7_log.txt","serverExe":"ST-LINK_gdbserver.exe","serverHost":"127.0.0.1","serverPort":"61236","serverPendingHaltTimeout":"5","serverCwd":"C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin","serverCubeProgPath":"C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin","serverHaltAllCores":false,"imagesAndSymbols":[{"imageFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf","symbolFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf"}],"__configurationTarget":6,"__sessionId":"1d4c8d99-fbcb-4e49-a319-d63f7789c1bd","__pid":23580},"deviceTrustzone":"TZ-disabled","svdPath":"C:\\Users\\angus\\AppData\\Local\\stm32cube\\packs\\STMicroelectronics\\stm32h7xx_dfp\\1.3.0\\SVD\\STM32H745_CM7.svd","serverApID":"0","quickReset":["monitor reset","tbreak main","continue"],"serverReset":"Connect under reset","serverInterface":"SWD","serverInterfaceFrequency":"Auto","serverShared":false,"openGdbConsole":false,"faultDivByZero":true,"faultUnalignedAccess":false,"faultHaltOnException":true,"deviceDebugInLowPower":true,"deviceStopWDGOnHalt":true}}}
+[18:58:14.068 UTC] From client: adapter/getDebugConfResolved(undefined)
+[18:58:14.068 UTC] To client: {"seq":0,"type":"response","request_seq":3,"command":"adapter/getDebugConfResolved","success":true,"body":{"type":"stlinkgdbtarget","request":"launch","name":"STM32: Flash Cortex-M7","origin":"snippet","cwd":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice","preLaunchTask":"Wait for ST-Link","preBuild":"${command:st-stm32-ide-debug-launch.build}","gdb":"C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gdb.EXE","deviceName":"STM32H745XIH3","deviceCore":"Cortex-M7","runEntry":"main","verbose":true,"logFile":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice/gdbClient_CM7_log.txt","serverExe":"ST-LINK_gdbserver.exe","serverHost":"127.0.0.1","serverPort":"61236","serverPendingHaltTimeout":"5","serverCwd":"C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin","serverCubeProgPath":"C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin","serverHaltAllCores":false,"imagesAndSymbols":[{"imageFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf","symbolFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf"}],"__configurationTarget":6,"__sessionId":"1d4c8d99-fbcb-4e49-a319-d63f7789c1bd","__pid":23580,"__initialConfig":{"type":"stlinkgdbtarget","request":"launch","name":"STM32: Flash Cortex-M7","origin":"snippet","cwd":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice","preLaunchTask":"Wait for ST-Link","preBuild":"${command:st-stm32-ide-debug-launch.build}","gdb":"C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gdb.EXE","deviceName":"STM32H745XIH3","deviceCore":"Cortex-M7","runEntry":"main","verbose":true,"logFile":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice/gdbClient_CM7_log.txt","serverExe":"ST-LINK_gdbserver.exe","serverHost":"127.0.0.1","serverPort":"61236","serverPendingHaltTimeout":"5","serverCwd":"C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin","serverCubeProgPath":"C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin","serverHaltAllCores":false,"imagesAndSymbols":[{"imageFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf","symbolFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\build\\Practice_CM7.elf"}],"__configurationTarget":6,"__sessionId":"1d4c8d99-fbcb-4e49-a319-d63f7789c1bd","__pid":23580},"deviceTrustzone":"TZ-disabled","svdPath":"C:\\Users\\angus\\AppData\\Local\\stm32cube\\packs\\STMicroelectronics\\stm32h7xx_dfp\\1.3.0\\SVD\\STM32H745_CM7.svd","serverApID":"0","quickReset":["monitor reset","tbreak main","continue"],"serverReset":"Connect under reset","serverInterface":"SWD","serverInterfaceFrequency":"Auto","serverShared":false,"openGdbConsole":false,"faultDivByZero":true,"faultUnalignedAccess":false,"faultHaltOnException":true,"deviceDebugInLowPower":true,"deviceStopWDGOnHalt":true}}
+[18:58:14.073 UTC] From client: setFunctionBreakpoints({"breakpoints":[]})
+[18:58:14.074 UTC] GDB command: 15 -break-list
+[18:58:14.089 UTC] GDB result: 15 done,BreakpointTable={nr_rows="1",nr_cols="6",hdr=[{width="7",alignment="-1",col_name="number",colhdr="Num"},{width="14",alignment="-1",col_name="type",colhdr="Type"},{width="4",alignment="-1",col_name="disp",colhdr="Disp"},{width="3",alignment="-1",col_name="enabled",colhdr="Enb"},{width="10",alignment="-1",col_name="addr",colhdr="Address"},{width="40",alignment="2",col_name="what",colhdr="What"}],body=[bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x080038b0",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="92",thread-groups=["i1"],times="0",original-location="main"}]}
+[18:58:14.090 UTC] To client: {"seq":0,"type":"response","request_seq":4,"command":"setFunctionBreakpoints","success":true,"body":{"breakpoints":[]}}
+[18:58:14.179 UTC] From client: configurationDone(undefined)
+[18:58:14.179 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"console","output":"\nIn the Debug Console view you can interact directly with GDB.\nTo display the value of an expression, type that expression which can reference\nvariables that are in scope. For example type '2 + 3' or the name of a variable.\nArbitrary commands can be sent to GDB by prefixing the input with a '>',\nfor example type '>show version' or '>help'.\n\n"}}
+[18:58:14.180 UTC] GDB command: 16 -exec-continue
+[18:58:14.184 UTC] GDB result: 16 running
+[18:58:14.184 UTC] GDB exec async: running,thread-id="all"
+[18:58:14.184 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:14.184 UTC] To client: {"seq":0,"type":"response","request_seq":5,"command":"configurationDone","success":true}
+[18:58:14.234 UTC] GDB notify async: breakpoint-modified,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x080038b0",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="92",thread-groups=["i1"],times="1",original-location="main"}
+[18:58:14.236 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"\n"}}
+[18:58:14.236 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Temporary breakpoint 1, main () at C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c:92\n"}}
+[18:58:14.236 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"92\t  MPU_Config();\n"}}
+[18:58:14.236 UTC] GDB exec async: stopped,reason="breakpoint-hit",disp="del",bkptno="1",frame={addr="0x080038b0",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="92",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:14.237 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"breakpoint","allThreadsStopped":true,"threadId":1}}
+[18:58:14.237 UTC] GDB notify async: breakpoint-deleted,id="1"
+[18:58:14.309 UTC] From client: threads(undefined)
+[18:58:14.309 UTC] GDB command: 17 -thread-info
+[18:58:14.312 UTC] GDB result: 17 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x080038b0",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="92",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:14.313 UTC] To client: {"seq":0,"type":"response","request_seq":6,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:14.344 UTC] From client: threads(undefined)
+[18:58:14.344 UTC] GDB command: 18 -thread-info
+[18:58:14.360 UTC] GDB result: 18 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x080038b0",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="92",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:14.360 UTC] To client: {"seq":0,"type":"response","request_seq":7,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:14.363 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:14.364 UTC] GDB command: 19 -stack-info-depth --thread 1 100
+[18:58:14.375 UTC] GDB result: 19 done,depth="1"
+[18:58:14.375 UTC] GDB command: 20 -stack-list-frames --thread 1 0 0
+[18:58:14.391 UTC] GDB result: 20 done,stack=[frame={level="0",addr="0x080038b0",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="92",arch="armv7e-m"}]
+[18:58:14.391 UTC] To client: {"seq":0,"type":"response","request_seq":8,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":92,"column":0,"name":"main","instructionPointerReference":"0x080038b0"}],"totalFrames":1}}
+[18:58:14.814 UTC] From client: scopes({"frameId":1000})
+[18:58:14.815 UTC] To client: {"seq":0,"type":"response","request_seq":9,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:14.817 UTC] From client: variables({"variablesReference":1000})
+[18:58:14.817 UTC] GDB command: 21 -stack-info-depth 100
+[18:58:14.818 UTC] GDB result: 21 done,depth="1"
+[18:58:14.818 UTC] GDB command: 22 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:14.834 UTC] GDB result: 22 done,variables=[]
+[18:58:14.834 UTC] To client: {"seq":0,"type":"response","request_seq":10,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:18.420 UTC] From client: next({"threadId":1})
+[18:58:18.420 UTC] GDB command: 23 -exec-next --thread 1
+[18:58:18.428 UTC] GDB result: 23 running
+[18:58:18.428 UTC] GDB exec async: running,thread-id="all"
+[18:58:18.428 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:18.428 UTC] To client: {"seq":0,"type":"response","request_seq":11,"command":"next","success":true}
+[18:58:18.517 UTC] GDB exec async: stopped,reason="end-stepping-range",frame={addr="0x080038b4",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="108",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:18.517 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"step","allThreadsStopped":true,"threadId":1}}
+[18:58:18.519 UTC] From client: threads(undefined)
+[18:58:18.519 UTC] GDB command: 24 -thread-info
+[18:58:18.528 UTC] GDB result: 24 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x080038b4",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="108",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:18.528 UTC] To client: {"seq":0,"type":"response","request_seq":12,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:18.530 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:18.531 UTC] GDB command: 25 -stack-info-depth --thread 1 100
+[18:58:18.543 UTC] GDB result: 25 done,depth="1"
+[18:58:18.543 UTC] GDB command: 26 -stack-list-frames --thread 1 0 0
+[18:58:18.558 UTC] GDB result: 26 done,stack=[frame={level="0",addr="0x080038b4",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="108",arch="armv7e-m"}]
+[18:58:18.558 UTC] To client: {"seq":0,"type":"response","request_seq":13,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":108,"column":0,"name":"main","instructionPointerReference":"0x080038b4"}],"totalFrames":1}}
+[18:58:18.965 UTC] From client: scopes({"frameId":1000})
+[18:58:18.965 UTC] To client: {"seq":0,"type":"response","request_seq":14,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:18.967 UTC] From client: variables({"variablesReference":1000})
+[18:58:18.967 UTC] GDB command: 27 -stack-info-depth 100
+[18:58:18.981 UTC] GDB result: 27 done,depth="1"
+[18:58:18.981 UTC] GDB command: 28 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:18.996 UTC] GDB result: 28 done,variables=[]
+[18:58:18.996 UTC] To client: {"seq":0,"type":"response","request_seq":15,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:19.215 UTC] From client: next({"threadId":1})
+[18:58:19.215 UTC] GDB command: 29 -exec-next --thread 1
+[18:58:19.231 UTC] GDB result: 29 running
+[18:58:19.231 UTC] GDB exec async: running,thread-id="all"
+[18:58:19.231 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:19.232 UTC] To client: {"seq":0,"type":"response","request_seq":16,"command":"next","success":true}
+[18:58:19.347 UTC] GDB exec async: stopped,reason="end-stepping-range",frame={addr="0x080038b8",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="115",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:19.348 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"step","allThreadsStopped":true,"threadId":1}}
+[18:58:19.355 UTC] From client: threads(undefined)
+[18:58:19.355 UTC] GDB command: 30 -thread-info
+[18:58:19.359 UTC] GDB result: 30 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x080038b8",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="115",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:19.359 UTC] To client: {"seq":0,"type":"response","request_seq":17,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:19.361 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:19.361 UTC] GDB command: 31 -stack-info-depth --thread 1 100
+[18:58:19.375 UTC] GDB result: 31 done,depth="1"
+[18:58:19.375 UTC] GDB command: 32 -stack-list-frames --thread 1 0 0
+[18:58:19.391 UTC] GDB result: 32 done,stack=[frame={level="0",addr="0x080038b8",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="115",arch="armv7e-m"}]
+[18:58:19.391 UTC] To client: {"seq":0,"type":"response","request_seq":18,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":115,"column":0,"name":"main","instructionPointerReference":"0x080038b8"}],"totalFrames":1}}
+[18:58:19.392 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:19.392 UTC] GDB command: 33 -stack-info-depth --thread 1 100
+[18:58:19.407 UTC] GDB result: 33 done,depth="1"
+[18:58:19.407 UTC] GDB command: 34 -stack-list-frames --thread 1 0 0
+[18:58:19.408 UTC] GDB result: 34 done,stack=[frame={level="0",addr="0x080038b8",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="115",arch="armv7e-m"}]
+[18:58:19.408 UTC] To client: {"seq":0,"type":"response","request_seq":19,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1001,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":115,"column":0,"name":"main","instructionPointerReference":"0x080038b8"}],"totalFrames":1}}
+[18:58:19.797 UTC] From client: scopes({"frameId":1000})
+[18:58:19.797 UTC] To client: {"seq":0,"type":"response","request_seq":20,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:19.798 UTC] From client: variables({"variablesReference":1000})
+[18:58:19.798 UTC] GDB command: 35 -stack-info-depth 100
+[18:58:19.801 UTC] GDB result: 35 done,depth="1"
+[18:58:19.801 UTC] GDB command: 36 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:19.817 UTC] GDB result: 36 done,variables=[]
+[18:58:19.817 UTC] To client: {"seq":0,"type":"response","request_seq":21,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:20.722 UTC] From client: next({"threadId":1})
+[18:58:20.722 UTC] GDB command: 37 -exec-next --thread 1
+[18:58:20.734 UTC] GDB result: 37 running
+[18:58:20.734 UTC] GDB exec async: running,thread-id="all"
+[18:58:20.734 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:20.734 UTC] To client: {"seq":0,"type":"response","request_seq":22,"command":"next","success":true}
+[18:58:20.817 UTC] GDB exec async: stopped,reason="end-stepping-range",frame={addr="0x080038bc",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="141",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:20.818 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"step","allThreadsStopped":true,"threadId":1}}
+[18:58:20.819 UTC] From client: threads(undefined)
+[18:58:20.819 UTC] GDB command: 38 -thread-info
+[18:58:20.829 UTC] GDB result: 38 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x080038bc",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="141",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:20.830 UTC] To client: {"seq":0,"type":"response","request_seq":23,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:20.835 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:20.835 UTC] GDB command: 39 -stack-info-depth --thread 1 100
+[18:58:20.844 UTC] GDB result: 39 done,depth="1"
+[18:58:20.844 UTC] GDB command: 40 -stack-list-frames --thread 1 0 0
+[18:58:20.859 UTC] GDB result: 40 done,stack=[frame={level="0",addr="0x080038bc",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="141",arch="armv7e-m"}]
+[18:58:20.859 UTC] To client: {"seq":0,"type":"response","request_seq":24,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":141,"column":0,"name":"main","instructionPointerReference":"0x080038bc"}],"totalFrames":1}}
+[18:58:21.264 UTC] From client: scopes({"frameId":1000})
+[18:58:21.264 UTC] To client: {"seq":0,"type":"response","request_seq":25,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:21.296 UTC] From client: variables({"variablesReference":1000})
+[18:58:21.296 UTC] GDB command: 41 -stack-info-depth 100
+[18:58:21.302 UTC] GDB result: 41 done,depth="1"
+[18:58:21.302 UTC] GDB command: 42 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:21.303 UTC] GDB result: 42 done,variables=[]
+[18:58:21.303 UTC] To client: {"seq":0,"type":"response","request_seq":26,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:22.822 UTC] From client: next({"threadId":1})
+[18:58:22.822 UTC] GDB command: 43 -exec-next --thread 1
+[18:58:22.828 UTC] GDB result: 43 running
+[18:58:22.828 UTC] GDB exec async: running,thread-id="all"
+[18:58:22.828 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:22.828 UTC] To client: {"seq":0,"type":"response","request_seq":27,"command":"next","success":true}
+[18:58:22.913 UTC] GDB exec async: stopped,reason="end-stepping-range",frame={addr="0x080038c0",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="144",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:22.913 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"step","allThreadsStopped":true,"threadId":1}}
+[18:58:22.915 UTC] From client: threads(undefined)
+[18:58:22.915 UTC] GDB command: 44 -thread-info
+[18:58:22.924 UTC] GDB result: 44 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x080038c0",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="144",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:22.924 UTC] To client: {"seq":0,"type":"response","request_seq":28,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:22.926 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:22.926 UTC] GDB command: 45 -stack-info-depth --thread 1 100
+[18:58:22.940 UTC] GDB result: 45 done,depth="1"
+[18:58:22.940 UTC] GDB command: 46 -stack-list-frames --thread 1 0 0
+[18:58:22.955 UTC] GDB result: 46 done,stack=[frame={level="0",addr="0x080038c0",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="144",arch="armv7e-m"}]
+[18:58:22.955 UTC] To client: {"seq":0,"type":"response","request_seq":29,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":144,"column":0,"name":"main","instructionPointerReference":"0x080038c0"}],"totalFrames":1}}
+[18:58:23.360 UTC] From client: scopes({"frameId":1000})
+[18:58:23.360 UTC] To client: {"seq":0,"type":"response","request_seq":30,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:23.362 UTC] From client: variables({"variablesReference":1000})
+[18:58:23.362 UTC] GDB command: 47 -stack-info-depth 100
+[18:58:23.370 UTC] GDB result: 47 done,depth="1"
+[18:58:23.370 UTC] GDB command: 48 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:23.387 UTC] GDB result: 48 done,variables=[]
+[18:58:23.387 UTC] To client: {"seq":0,"type":"response","request_seq":31,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:27.107 UTC] From client: next({"threadId":1})
+[18:58:27.107 UTC] GDB command: 49 -exec-next --thread 1
+[18:58:27.114 UTC] GDB result: 49 running
+[18:58:27.114 UTC] GDB exec async: running,thread-id="all"
+[18:58:27.114 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:27.114 UTC] To client: {"seq":0,"type":"response","request_seq":32,"command":"next","success":true}
+[18:58:27.404 UTC] GDB exec async: stopped,reason="end-stepping-range",frame={addr="0x080038ce",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="146",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:27.404 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"step","allThreadsStopped":true,"threadId":1}}
+[18:58:27.407 UTC] From client: threads(undefined)
+[18:58:27.407 UTC] GDB command: 50 -thread-info
+[18:58:27.424 UTC] GDB result: 50 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x080038ce",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="146",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:27.424 UTC] To client: {"seq":0,"type":"response","request_seq":33,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:27.428 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:27.428 UTC] GDB command: 51 -stack-info-depth --thread 1 100
+[18:58:27.440 UTC] GDB result: 51 done,depth="1"
+[18:58:27.440 UTC] GDB command: 52 -stack-list-frames --thread 1 0 0
+[18:58:27.455 UTC] GDB result: 52 done,stack=[frame={level="0",addr="0x080038ce",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="146",arch="armv7e-m"}]
+[18:58:27.455 UTC] To client: {"seq":0,"type":"response","request_seq":34,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":146,"column":0,"name":"main","instructionPointerReference":"0x080038ce"}],"totalFrames":1}}
+[18:58:27.889 UTC] From client: scopes({"frameId":1000})
+[18:58:27.889 UTC] To client: {"seq":0,"type":"response","request_seq":35,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:27.894 UTC] From client: variables({"variablesReference":1000})
+[18:58:27.895 UTC] GDB command: 53 -stack-info-depth 100
+[18:58:27.905 UTC] GDB result: 53 done,depth="1"
+[18:58:27.905 UTC] GDB command: 54 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:27.920 UTC] GDB result: 54 done,variables=[]
+[18:58:27.921 UTC] To client: {"seq":0,"type":"response","request_seq":36,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:28.350 UTC] From client: next({"threadId":1})
+[18:58:28.350 UTC] GDB command: 55 -exec-next --thread 1
+[18:58:28.361 UTC] GDB result: 55 running
+[18:58:28.361 UTC] GDB exec async: running,thread-id="all"
+[18:58:28.361 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:28.362 UTC] To client: {"seq":0,"type":"response","request_seq":37,"command":"next","success":true}
+[18:58:28.475 UTC] GDB exec async: stopped,reason="end-stepping-range",frame={addr="0x080038d4",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="147",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:28.475 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"step","allThreadsStopped":true,"threadId":1}}
+[18:58:28.477 UTC] From client: threads(undefined)
+[18:58:28.477 UTC] GDB command: 56 -thread-info
+[18:58:28.488 UTC] GDB result: 56 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x080038d4",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="147",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:28.488 UTC] To client: {"seq":0,"type":"response","request_seq":38,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:28.490 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:28.490 UTC] GDB command: 57 -stack-info-depth --thread 1 100
+[18:58:28.502 UTC] GDB result: 57 done,depth="1"
+[18:58:28.502 UTC] GDB command: 58 -stack-list-frames --thread 1 0 0
+[18:58:28.515 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:28.515 UTC] GDB command: 59 -stack-info-depth --thread 1 100
+[18:58:28.517 UTC] GDB result: 58 done,stack=[frame={level="0",addr="0x080038d4",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="147",arch="armv7e-m"}]
+[18:58:28.517 UTC] To client: {"seq":0,"type":"response","request_seq":39,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":147,"column":0,"name":"main","instructionPointerReference":"0x080038d4"}],"totalFrames":1}}
+[18:58:28.518 UTC] GDB result: 59 done,depth="1"
+[18:58:28.518 UTC] GDB command: 60 -stack-list-frames --thread 1 0 0
+[18:58:28.533 UTC] GDB result: 60 done,stack=[frame={level="0",addr="0x080038d4",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="147",arch="armv7e-m"}]
+[18:58:28.534 UTC] To client: {"seq":0,"type":"response","request_seq":40,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1001,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":147,"column":0,"name":"main","instructionPointerReference":"0x080038d4"}],"totalFrames":1}}
+[18:58:28.932 UTC] From client: scopes({"frameId":1000})
+[18:58:28.932 UTC] To client: {"seq":0,"type":"response","request_seq":41,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:28.938 UTC] From client: variables({"variablesReference":1000})
+[18:58:28.938 UTC] GDB command: 61 -stack-info-depth 100
+[18:58:28.947 UTC] GDB result: 61 done,depth="1"
+[18:58:28.947 UTC] GDB command: 62 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:28.962 UTC] GDB result: 62 done,variables=[]
+[18:58:28.963 UTC] To client: {"seq":0,"type":"response","request_seq":42,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:29.355 UTC] From client: next({"threadId":1})
+[18:58:29.355 UTC] GDB command: 63 -exec-next --thread 1
+[18:58:29.359 UTC] GDB result: 63 running
+[18:58:29.360 UTC] GDB exec async: running,thread-id="all"
+[18:58:29.360 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:29.360 UTC] To client: {"seq":0,"type":"response","request_seq":43,"command":"next","success":true}
+[18:58:29.483 UTC] GDB exec async: stopped,reason="end-stepping-range",frame={addr="0x080038da",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="148",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:29.483 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"step","allThreadsStopped":true,"threadId":1}}
+[18:58:29.485 UTC] From client: threads(undefined)
+[18:58:29.485 UTC] GDB command: 64 -thread-info
+[18:58:29.494 UTC] GDB result: 64 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x080038da",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="148",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:29.494 UTC] To client: {"seq":0,"type":"response","request_seq":44,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:29.496 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:29.497 UTC] GDB command: 65 -stack-info-depth --thread 1 100
+[18:58:29.509 UTC] GDB result: 65 done,depth="1"
+[18:58:29.510 UTC] GDB command: 66 -stack-list-frames --thread 1 0 0
+[18:58:29.515 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:29.515 UTC] GDB command: 67 -stack-info-depth --thread 1 100
+[18:58:29.526 UTC] GDB result: 66 done,stack=[frame={level="0",addr="0x080038da",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="148",arch="armv7e-m"}]
+[18:58:29.526 UTC] To client: {"seq":0,"type":"response","request_seq":45,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":148,"column":0,"name":"main","instructionPointerReference":"0x080038da"}],"totalFrames":1}}
+[18:58:29.526 UTC] GDB result: 67 done,depth="1"
+[18:58:29.526 UTC] GDB command: 68 -stack-list-frames --thread 1 0 0
+[18:58:29.542 UTC] GDB result: 68 done,stack=[frame={level="0",addr="0x080038da",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="148",arch="armv7e-m"}]
+[18:58:29.542 UTC] To client: {"seq":0,"type":"response","request_seq":46,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1001,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":148,"column":0,"name":"main","instructionPointerReference":"0x080038da"}],"totalFrames":1}}
+[18:58:29.935 UTC] From client: scopes({"frameId":1000})
+[18:58:29.935 UTC] To client: {"seq":0,"type":"response","request_seq":47,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:29.937 UTC] From client: variables({"variablesReference":1000})
+[18:58:29.937 UTC] GDB command: 69 -stack-info-depth 100
+[18:58:29.951 UTC] GDB result: 69 done,depth="1"
+[18:58:29.951 UTC] GDB command: 70 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:29.966 UTC] GDB result: 70 done,variables=[]
+[18:58:29.966 UTC] To client: {"seq":0,"type":"response","request_seq":48,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:32.785 UTC] From client: next({"threadId":1})
+[18:58:32.785 UTC] GDB command: 71 -exec-next --thread 1
+[18:58:32.795 UTC] GDB result: 71 running
+[18:58:32.795 UTC] GDB exec async: running,thread-id="all"
+[18:58:32.795 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:32.796 UTC] To client: {"seq":0,"type":"response","request_seq":49,"command":"next","success":true}
+[18:58:32.957 UTC] GDB exec async: stopped,reason="end-stepping-range",frame={addr="0x080038e2",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="149",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:32.957 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"step","allThreadsStopped":true,"threadId":1}}
+[18:58:32.959 UTC] From client: threads(undefined)
+[18:58:32.959 UTC] GDB command: 72 -thread-info
+[18:58:32.968 UTC] GDB result: 72 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x080038e2",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="149",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:32.968 UTC] To client: {"seq":0,"type":"response","request_seq":50,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:32.970 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:32.970 UTC] GDB command: 73 -stack-info-depth --thread 1 100
+[18:58:32.983 UTC] GDB result: 73 done,depth="1"
+[18:58:32.984 UTC] GDB command: 74 -stack-list-frames --thread 1 0 0
+[18:58:33.000 UTC] GDB result: 74 done,stack=[frame={level="0",addr="0x080038e2",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="149",arch="armv7e-m"}]
+[18:58:33.000 UTC] To client: {"seq":0,"type":"response","request_seq":51,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":149,"column":0,"name":"main","instructionPointerReference":"0x080038e2"}],"totalFrames":1}}
+[18:58:33.410 UTC] From client: scopes({"frameId":1000})
+[18:58:33.410 UTC] To client: {"seq":0,"type":"response","request_seq":52,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:33.411 UTC] From client: variables({"variablesReference":1000})
+[18:58:33.411 UTC] GDB command: 75 -stack-info-depth 100
+[18:58:33.425 UTC] GDB result: 75 done,depth="1"
+[18:58:33.425 UTC] GDB command: 76 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:33.441 UTC] GDB result: 76 done,variables=[]
+[18:58:33.441 UTC] To client: {"seq":0,"type":"response","request_seq":53,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:33.984 UTC] From client: next({"threadId":1})
+[18:58:33.984 UTC] GDB command: 77 -exec-next --thread 1
+[18:58:33.999 UTC] GDB result: 77 running
+[18:58:33.999 UTC] GDB exec async: running,thread-id="all"
+[18:58:33.999 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:33.999 UTC] To client: {"seq":0,"type":"response","request_seq":54,"command":"next","success":true}
+[18:58:34.146 UTC] GDB exec async: stopped,reason="end-stepping-range",frame={addr="0x080038ea",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="150",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:34.146 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"step","allThreadsStopped":true,"threadId":1}}
+[18:58:34.148 UTC] From client: threads(undefined)
+[18:58:34.148 UTC] GDB command: 78 -thread-info
+[18:58:34.157 UTC] GDB result: 78 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x080038ea",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="150",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:34.157 UTC] To client: {"seq":0,"type":"response","request_seq":55,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:34.159 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:34.159 UTC] GDB command: 79 -stack-info-depth --thread 1 100
+[18:58:34.172 UTC] GDB result: 79 done,depth="1"
+[18:58:34.172 UTC] GDB command: 80 -stack-list-frames --thread 1 0 0
+[18:58:34.174 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:34.174 UTC] GDB command: 81 -stack-info-depth --thread 1 100
+[18:58:34.188 UTC] GDB result: 80 done,stack=[frame={level="0",addr="0x080038ea",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="150",arch="armv7e-m"}]
+[18:58:34.188 UTC] To client: {"seq":0,"type":"response","request_seq":56,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":150,"column":0,"name":"main","instructionPointerReference":"0x080038ea"}],"totalFrames":1}}
+[18:58:34.189 UTC] GDB result: 81 done,depth="1"
+[18:58:34.189 UTC] GDB command: 82 -stack-list-frames --thread 1 0 0
+[18:58:34.204 UTC] GDB result: 82 done,stack=[frame={level="0",addr="0x080038ea",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="150",arch="armv7e-m"}]
+[18:58:34.204 UTC] To client: {"seq":0,"type":"response","request_seq":57,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1001,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":150,"column":0,"name":"main","instructionPointerReference":"0x080038ea"}],"totalFrames":1}}
+[18:58:34.610 UTC] From client: scopes({"frameId":1000})
+[18:58:34.610 UTC] To client: {"seq":0,"type":"response","request_seq":58,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:34.611 UTC] From client: variables({"variablesReference":1000})
+[18:58:34.611 UTC] GDB command: 83 -stack-info-depth 100
+[18:58:34.625 UTC] GDB result: 83 done,depth="1"
+[18:58:34.626 UTC] GDB command: 84 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:34.641 UTC] GDB result: 84 done,variables=[]
+[18:58:34.641 UTC] To client: {"seq":0,"type":"response","request_seq":59,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:34.725 UTC] From client: next({"threadId":1})
+[18:58:34.725 UTC] GDB command: 85 -exec-next --thread 1
+[18:58:34.734 UTC] GDB result: 85 running
+[18:58:34.734 UTC] GDB exec async: running,thread-id="all"
+[18:58:34.734 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:34.734 UTC] To client: {"seq":0,"type":"response","request_seq":60,"command":"next","success":true}
+[18:58:34.863 UTC] GDB exec async: stopped,reason="end-stepping-range",frame={addr="0x080038f2",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="151",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:34.863 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"step","allThreadsStopped":true,"threadId":1}}
+[18:58:34.865 UTC] From client: threads(undefined)
+[18:58:34.865 UTC] GDB command: 86 -thread-info
+[18:58:34.874 UTC] GDB result: 86 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x080038f2",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="151",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:34.874 UTC] To client: {"seq":0,"type":"response","request_seq":61,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:34.875 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:34.875 UTC] GDB command: 87 -stack-info-depth --thread 1 100
+[18:58:34.889 UTC] GDB result: 87 done,depth="1"
+[18:58:34.889 UTC] GDB command: 88 -stack-list-frames --thread 1 0 0
+[18:58:34.889 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:34.890 UTC] GDB command: 89 -stack-info-depth --thread 1 100
+[18:58:34.904 UTC] GDB result: 88 done,stack=[frame={level="0",addr="0x080038f2",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="151",arch="armv7e-m"}]
+[18:58:34.904 UTC] To client: {"seq":0,"type":"response","request_seq":62,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":151,"column":0,"name":"main","instructionPointerReference":"0x080038f2"}],"totalFrames":1}}
+[18:58:34.904 UTC] GDB result: 89 done,depth="1"
+[18:58:34.904 UTC] GDB command: 90 -stack-list-frames --thread 1 0 0
+[18:58:34.920 UTC] GDB result: 90 done,stack=[frame={level="0",addr="0x080038f2",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="151",arch="armv7e-m"}]
+[18:58:34.920 UTC] To client: {"seq":0,"type":"response","request_seq":63,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1001,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":151,"column":0,"name":"main","instructionPointerReference":"0x080038f2"}],"totalFrames":1}}
+[18:58:35.309 UTC] From client: scopes({"frameId":1000})
+[18:58:35.309 UTC] To client: {"seq":0,"type":"response","request_seq":64,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:35.311 UTC] From client: variables({"variablesReference":1000})
+[18:58:35.311 UTC] GDB command: 91 -stack-info-depth 100
+[18:58:35.325 UTC] GDB result: 91 done,depth="1"
+[18:58:35.325 UTC] GDB command: 92 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:35.339 UTC] GDB result: 92 done,variables=[]
+[18:58:35.340 UTC] To client: {"seq":0,"type":"response","request_seq":65,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:35.436 UTC] From client: next({"threadId":1})
+[18:58:35.436 UTC] GDB command: 93 -exec-next --thread 1
+[18:58:35.449 UTC] GDB result: 93 running
+[18:58:35.449 UTC] GDB exec async: running,thread-id="all"
+[18:58:35.449 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:35.449 UTC] To client: {"seq":0,"type":"response","request_seq":66,"command":"next","success":true}
+[18:58:35.582 UTC] GDB exec async: stopped,reason="end-stepping-range",frame={addr="0x080038f8",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="152",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:35.582 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"step","allThreadsStopped":true,"threadId":1}}
+[18:58:35.584 UTC] From client: threads(undefined)
+[18:58:35.584 UTC] GDB command: 94 -thread-info
+[18:58:35.604 UTC] GDB result: 94 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x080038f8",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="152",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:35.604 UTC] To client: {"seq":0,"type":"response","request_seq":67,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:35.606 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:35.606 UTC] GDB command: 95 -stack-info-depth --thread 1 100
+[18:58:35.620 UTC] GDB result: 95 done,depth="1"
+[18:58:35.620 UTC] GDB command: 96 -stack-list-frames --thread 1 0 0
+[18:58:35.620 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:35.620 UTC] GDB command: 97 -stack-info-depth --thread 1 100
+[18:58:35.635 UTC] GDB result: 96 done,stack=[frame={level="0",addr="0x080038f8",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="152",arch="armv7e-m"}]
+[18:58:35.635 UTC] To client: {"seq":0,"type":"response","request_seq":68,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":152,"column":0,"name":"main","instructionPointerReference":"0x080038f8"}],"totalFrames":1}}
+[18:58:35.635 UTC] GDB result: 97 done,depth="1"
+[18:58:35.635 UTC] GDB command: 98 -stack-list-frames --thread 1 0 0
+[18:58:35.650 UTC] GDB result: 98 done,stack=[frame={level="0",addr="0x080038f8",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="152",arch="armv7e-m"}]
+[18:58:35.650 UTC] To client: {"seq":0,"type":"response","request_seq":69,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1001,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":152,"column":0,"name":"main","instructionPointerReference":"0x080038f8"}],"totalFrames":1}}
+[18:58:36.047 UTC] From client: scopes({"frameId":1000})
+[18:58:36.047 UTC] To client: {"seq":0,"type":"response","request_seq":70,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:36.051 UTC] From client: variables({"variablesReference":1000})
+[18:58:36.051 UTC] GDB command: 99 -stack-info-depth 100
+[18:58:36.061 UTC] GDB result: 99 done,depth="1"
+[18:58:36.061 UTC] GDB command: 100 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:36.076 UTC] GDB result: 100 done,variables=[]
+[18:58:36.076 UTC] To client: {"seq":0,"type":"response","request_seq":71,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:36.218 UTC] From client: next({"threadId":1})
+[18:58:36.218 UTC] GDB command: 101 -exec-next --thread 1
+[18:58:36.233 UTC] GDB result: 101 running
+[18:58:36.233 UTC] GDB exec async: running,thread-id="all"
+[18:58:36.233 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:36.233 UTC] To client: {"seq":0,"type":"response","request_seq":72,"command":"next","success":true}
+[18:58:36.474 UTC] GDB exec async: stopped,reason="end-stepping-range",frame={addr="0x08003904",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="163",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:36.474 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"step","allThreadsStopped":true,"threadId":1}}
+[18:58:36.475 UTC] From client: threads(undefined)
+[18:58:36.475 UTC] GDB command: 102 -thread-info
+[18:58:36.486 UTC] GDB result: 102 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x08003904",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="163",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:36.486 UTC] To client: {"seq":0,"type":"response","request_seq":73,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:36.488 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:36.488 UTC] GDB command: 103 -stack-info-depth --thread 1 100
+[18:58:36.502 UTC] GDB result: 103 done,depth="1"
+[18:58:36.502 UTC] GDB command: 104 -stack-list-frames --thread 1 0 0
+[18:58:36.518 UTC] GDB result: 104 done,stack=[frame={level="0",addr="0x08003904",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="163",arch="armv7e-m"}]
+[18:58:36.518 UTC] To client: {"seq":0,"type":"response","request_seq":74,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":163,"column":0,"name":"main","instructionPointerReference":"0x08003904"}],"totalFrames":1}}
+[18:58:36.940 UTC] From client: scopes({"frameId":1000})
+[18:58:36.940 UTC] To client: {"seq":0,"type":"response","request_seq":75,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:36.945 UTC] From client: variables({"variablesReference":1000})
+[18:58:36.945 UTC] GDB command: 105 -stack-info-depth 100
+[18:58:36.955 UTC] GDB result: 105 done,depth="1"
+[18:58:36.955 UTC] GDB command: 106 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:36.970 UTC] GDB result: 106 done,variables=[]
+[18:58:36.970 UTC] To client: {"seq":0,"type":"response","request_seq":76,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:39.488 UTC] From client: next({"threadId":1})
+[18:58:39.488 UTC] GDB command: 107 -exec-next --thread 1
+[18:58:39.493 UTC] GDB result: 107 running
+[18:58:39.493 UTC] GDB exec async: running,thread-id="all"
+[18:58:39.493 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:39.493 UTC] To client: {"seq":0,"type":"response","request_seq":77,"command":"next","success":true}
+[18:58:39.671 UTC] GDB exec async: stopped,reason="end-stepping-range",frame={addr="0x0800390c",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="164",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:39.671 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"step","allThreadsStopped":true,"threadId":1}}
+[18:58:39.672 UTC] From client: threads(undefined)
+[18:58:39.672 UTC] GDB command: 108 -thread-info
+[18:58:39.684 UTC] GDB result: 108 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x0800390c",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="164",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:39.685 UTC] To client: {"seq":0,"type":"response","request_seq":78,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:39.687 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:39.687 UTC] GDB command: 109 -stack-info-depth --thread 1 100
+[18:58:39.699 UTC] GDB result: 109 done,depth="1"
+[18:58:39.699 UTC] GDB command: 110 -stack-list-frames --thread 1 0 0
+[18:58:39.714 UTC] GDB result: 110 done,stack=[frame={level="0",addr="0x0800390c",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="164",arch="armv7e-m"}]
+[18:58:39.715 UTC] To client: {"seq":0,"type":"response","request_seq":79,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":164,"column":0,"name":"main","instructionPointerReference":"0x0800390c"}],"totalFrames":1}}
+[18:58:40.137 UTC] From client: scopes({"frameId":1000})
+[18:58:40.137 UTC] To client: {"seq":0,"type":"response","request_seq":80,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:40.140 UTC] From client: variables({"variablesReference":1000})
+[18:58:40.140 UTC] GDB command: 111 -stack-info-depth 100
+[18:58:40.147 UTC] GDB result: 111 done,depth="1"
+[18:58:40.147 UTC] GDB command: 112 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:40.163 UTC] GDB result: 112 done,variables=[]
+[18:58:40.163 UTC] To client: {"seq":0,"type":"response","request_seq":81,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:41.115 UTC] From client: next({"threadId":1})
+[18:58:41.115 UTC] GDB command: 113 -exec-next --thread 1
+[18:58:41.124 UTC] GDB result: 113 running
+[18:58:41.124 UTC] GDB exec async: running,thread-id="all"
+[18:58:41.124 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:41.124 UTC] To client: {"seq":0,"type":"response","request_seq":82,"command":"next","success":true}
+[18:58:41.768 UTC] GDB exec async: stopped,reason="end-stepping-range",frame={addr="0x08003914",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="163",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:58:41.769 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"step","allThreadsStopped":true,"threadId":1}}
+[18:58:41.770 UTC] From client: threads(undefined)
+[18:58:41.770 UTC] GDB command: 114 -thread-info
+[18:58:41.780 UTC] GDB result: 114 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x08003914",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="163",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:58:41.780 UTC] To client: {"seq":0,"type":"response","request_seq":83,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:58:41.782 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:58:41.782 UTC] GDB command: 115 -stack-info-depth --thread 1 100
+[18:58:41.794 UTC] GDB result: 115 done,depth="1"
+[18:58:41.794 UTC] GDB command: 116 -stack-list-frames --thread 1 0 0
+[18:58:41.810 UTC] GDB result: 116 done,stack=[frame={level="0",addr="0x08003914",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM7/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c",line="163",arch="armv7e-m"}]
+[18:58:41.811 UTC] To client: {"seq":0,"type":"response","request_seq":84,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM7\\Core\\Src\\main.c","sourceReference":0},"line":163,"column":0,"name":"main","instructionPointerReference":"0x08003914"}],"totalFrames":1}}
+[18:58:42.230 UTC] From client: scopes({"frameId":1000})
+[18:58:42.230 UTC] To client: {"seq":0,"type":"response","request_seq":85,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:58:42.231 UTC] From client: variables({"variablesReference":1000})
+[18:58:42.231 UTC] GDB command: 117 -stack-info-depth 100
+[18:58:42.245 UTC] GDB result: 117 done,depth="1"
+[18:58:42.245 UTC] GDB command: 118 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:58:42.261 UTC] GDB result: 118 done,variables=[]
+[18:58:42.261 UTC] To client: {"seq":0,"type":"response","request_seq":86,"command":"variables","success":true,"body":{"variables":[]}}
+[18:58:49.246 UTC] From client: continue({"threadId":1})
+[18:58:49.247 UTC] GDB command: 119 -exec-continue --thread 1
+[18:58:49.263 UTC] GDB result: 119 running
+[18:58:49.263 UTC] GDB exec async: running,thread-id="all"
+[18:58:49.263 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:58:49.263 UTC] To client: {"seq":0,"type":"response","request_seq":87,"command":"continue","success":true,"body":{"allThreadsContinued":true}}
+[19:41:29.730 UTC] From client: disconnect({"restart":false})
+[19:41:29.734 UTC] GDB command: 120 -gdb-exit
+[19:41:29.745 UTC] GDB result: 120 exit
+[19:41:29.749 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"Cannot execute this command while the target is running.\n"}}
+[19:41:29.749 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"Use the \"interrupt\" command to stop the target\n"}}
+[19:41:29.750 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"and then try again.\n"}}
+[19:41:29.753 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"C:\\ST\\STM32CubeCLT_1.22.0\\STLink-gdb-server\\bin\\ST-LINK_gdbserver.exe is killed by signal SIGTERM"}}
+[19:41:29.753 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"gdbserver stopped"}}
+[19:41:29.753 UTC] To client: {"seq":0,"type":"response","request_seq":88,"command":"disconnect","success":true}

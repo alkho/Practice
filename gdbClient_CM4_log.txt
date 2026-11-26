@@ -1,0 +1,230 @@
+2026-11-20, 18:52:21.943 UTC
+[18:52:21.943 UTC] From client: initialize({"clientID":"vscode","clientName":"Visual Studio Code","adapterID":"stlinkgdbtarget","pathFormat":"path","linesStartAt1":true,"columnsStartAt1":true,"supportsVariableType":true,"supportsVariablePaging":true,"supportsRunInTerminalRequest":true,"locale":"en","supportsProgressReporting":true,"supportsInvalidatedEvent":true,"supportsMemoryReferences":true,"supportsArgsCanBeInterpretedByShell":true,"supportsMemoryEvent":true,"supportsStartDebuggingRequest":true,"supportsANSIStyling":true})
+[18:52:21.943 UTC] To client: {"seq":0,"type":"response","request_seq":1,"command":"initialize","success":true,"body":{"supportsEvaluateForHovers":true,"supportsConfigurationDoneRequest":true,"supportsSetVariable":true,"supportsConditionalBreakpoints":true,"supportsHitConditionalBreakpoints":true,"supportsLogPoints":true,"supportsFunctionBreakpoints":true,"supportsDisassembleRequest":true,"supportsReadMemoryRequest":true,"supportsWriteMemoryRequest":true,"supportsSteppingGranularity":true}}
+[18:52:21.943 UTC] From client: launch({"type":"stlinkgdbtarget","request":"launch","name":"STM32: Flash Cortex-M4","origin":"snippet","cwd":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice","preLaunchTask":"Wait for ST-Link","preBuild":"${command:st-stm32-ide-debug-launch.build}","gdb":"C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gdb.EXE","deviceName":"STM32H745XIH3","deviceCore":"Cortex-M4","runEntry":"main","verbose":true,"logFile":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice/gdbClient_CM4_log.txt","serverExe":"ST-LINK_gdbserver.exe","serverHost":"127.0.0.1","serverPort":"61237","serverPendingHaltTimeout":"5","serverCwd":"C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin","serverCubeProgPath":"C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin","serverHaltAllCores":false,"imagesAndSymbols":[{"imageFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf","symbolFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf"}],"__configurationTarget":6,"__sessionId":"00c879ba-6311-4841-9993-74c94ca098d0"})
+[18:52:21.943 UTC] From Debug Session: start Launch Sequence
+[18:52:22.363 UTC] From Debug Session: Step pre-build
+[18:52:22.363 UTC] From Debug Session: Step validate debug configuration
+[18:52:22.614 UTC] From Debug Session: Step ST-Link device check
+[18:52:22.614 UTC] From Debug Session: Step start STLink GDB Server
+[18:52:22.614 UTC] GDB Server command line executed: C:\ST\STM32CubeCLT_1.22.0\STLink-gdb-server\bin\ST-LINK_gdbserver.exe -cp C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin -k -d -m 0 --pend-halt-timeout 5 -p 61237 -l 1
+[18:52:22.634 UTC] From Debug Session: Step check genuine ST device
+[18:52:22.634 UTC] From Debug Session: Step start RTOS Proxie(s)
+[18:52:22.635 UTC] From Debug Session: Step start gdb client debug
+[18:52:22.650 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"\r\n\r\nSTMicroelectronics ST-LINK GDB server. Version 7.14.0\r\nCopyright (c) 2026, STMicroelectronics. All rights reserved.\r\n\r\nStarting server with the following options:\r\n        Persistent Mode            : Disabled\r\n        Logging Level              : 1\r\n        Listen Port Number         : 61237\r\n        Status Refresh Delay       : 15s\r\n        Verbose Mode               : Disabled\r\n        SWD Debug                  : Enabled\r\n        InitWhile                  : Enabled\r\n\r\n"}}
+[18:52:22.660 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"ST-LINK firmware update available. Upgrade the ST-LINK firmware using the upgrade tool.\r\n"}}
+[18:52:22.694 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Waiting for debugger connection...\r\n"}}
+[18:52:22.757 UTC] GDB notify async: thread-group-added,id="i1"
+[18:52:22.758 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"GNU gdb (GNU Tools for STM32 14.3.rel1.20251027-0700) 15.2.90.20241229-git\n"}}
+[18:52:22.758 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Copyright (C) 2024 Free Software Foundation, Inc.\n"}}
+[18:52:22.758 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>\nThis is free software: you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law."}}
+[18:52:22.758 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"\nType \"show copying\" and \"show warranty\" for details.\n"}}
+[18:52:22.758 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"This GDB was configured as \"--host=x86_64-w64-mingw32 --target=arm-none-eabi\".\n"}}
+[18:52:22.758 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Type \"show configuration\" for configuration details.\n"}}
+[18:52:22.758 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"For bug reporting instructions, please see:\n"}}
+[18:52:22.758 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"<https://www.gnu.org/software/gdb/bugs/>.\n"}}
+[18:52:22.759 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Find the GDB manual and other documentation resources online at:\n    <"}}
+[18:52:22.759 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"http://www.gnu.org/software/gdb/documentation/>.\n\n"}}
+[18:52:22.759 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"For help, type \"help\".\n"}}
+[18:52:22.759 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Type \"apropos word\" to search for commands related to \"word\".\n"}}
+[18:52:22.759 UTC] GDB command: 0 -gdb-set non-stop off
+[18:52:22.777 UTC] GDB result: 0 done
+[18:52:22.778 UTC] GDB command: 1 -gdb-set mi-async on
+[18:52:22.792 UTC] GDB result: 1 done
+[18:52:22.792 UTC] From Debug Session: Step load program
+[18:52:22.792 UTC] GDB command: 2 -file-exec-and-symbols "C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf"
+[18:52:22.824 UTC] GDB result: 2 done
+[18:52:22.824 UTC] From Debug Session: Step load symbols (STLink adapter)
+[18:52:22.824 UTC] GDB command: 3 -enable-pretty-printing
+[18:52:22.839 UTC] GDB result: 3 done
+[18:52:22.839 UTC] From Debug Session: Step load symbols C:\Users\angus\OneDrive\Our Files\Coding Interview\Practice\CM4\build\Practice_CM4.elf (STLink adapter)
+[18:52:22.839 UTC] GDB command: 4 add-symbol-file "C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf" 
+[18:52:22.855 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"add-symbol-file \"C:\\\\Users\\\\angus\\\\OneDrive\\\\Our Files\\\\Coding Interview\\\\Practice\\\\CM4\\\\build\\\\Practice_CM4.elf\" \n"}}
+[18:52:22.855 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"add symbol table from file \"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf\"\n"}}
+[18:52:22.855 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"(y or n) [answered Y; input not from terminal]\n"}}
+[18:52:22.855 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Reading symbols from C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf...\n"}}
+[18:52:22.855 UTC] GDB result: 4 done
+[18:52:22.855 UTC] From Debug Session: Step connect to target
+[18:52:22.855 UTC] GDB command: 5 -target-select remote 127.0.0.1:61237
+[18:52:22.873 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Debugger connected\r\n"}}
+[18:52:22.873 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Waiting for debugger connection...\r\n"}}
+[18:52:22.894 UTC] GDB notify async: thread-group-started,id="i1",pid="42000"
+[18:52:22.894 UTC] GDB notify async: thread-created,id="1",group-id="i1"
+[18:52:22.907 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"0x08003ca8 in ?? ()\n"}}
+[18:52:22.907 UTC] GDB exec async: stopped,frame={addr="0x08003ca8",func="??",args=[],arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:52:22.908 UTC] GDB result: 5 connected
+[18:52:22.908 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"console","output":"connected to remote target 127.0.0.1:61237"}}
+[18:52:22.908 UTC] From Debug Session: Step apply reset strategy
+[18:52:22.908 UTC] From Debug Session: Step execute init commands
+[18:52:22.908 UTC] GDB command: 6 tbreak main
+[18:52:22.917 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"tbreak main\n"}}
+[18:52:22.983 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Temporary breakpoint 1 at 0x8100cda: file C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM4/Core/Src/main.c, line 152.\n"}}
+[18:52:22.983 UTC] GDB notify async: breakpoint-created,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x08100cda",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM4/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\Core\\Src\\main.c",line="152",thread-groups=["i1"],times="0",original-location="main"}
+[18:52:22.983 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Note: automatically using hardware breakpoints for read-only addresses.\n"}}
+[18:52:22.983 UTC] GDB result: 6 done
+[18:52:22.984 UTC] From Debug Session: Step load images
+[18:52:22.984 UTC] GDB command: 7 load "C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf" 
+[18:52:22.996 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"load \"C:\\\\Users\\\\angus\\\\OneDrive\\\\Our Files\\\\Coding Interview\\\\Practice\\\\CM4\\\\build\\\\Practice_CM4.elf\" \n"}}
+[18:52:22.997 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Loading section .isr_vector, size 0x298 lma 0x8100000\n"}}
+[18:52:22.997 UTC] GDB status async: download,{section=".isr_vector",section-size="664",total-size="2003979"}
+[18:52:22.997 UTC] GDB status async: download,{section=".isr_vector",section-sent="664",section-size="664",total-sent="664",total-size="2003979"}
+[18:52:22.997 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Loading section .text, size 0xe04 lma 0x8100298\n"}}
+[18:52:22.998 UTC] GDB status async: download,{section=".text",section-size="3588",total-size="2003979"}
+[18:52:22.998 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Loading section .rodata, size 0x10 lma 0x810109c\n"}}
+[18:52:22.998 UTC] GDB status async: download,{section=".rodata",section-size="16",total-size="2003979"}
+[18:52:22.998 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Loading section .init_array, size 0x4 lma 0x81010ac\n"}}
+[18:52:22.998 UTC] GDB status async: download,{section=".init_array",section-size="4",total-size="2003979"}
+[18:52:22.998 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Loading section .fini_array, size 0x4 lma 0x81010b0\n"}}
+[18:52:22.998 UTC] GDB status async: download,{section=".fini_array",section-size="4",total-size="2003979"}
+[18:52:22.998 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Loading section .data, size 0x10 lma 0x81010b4\n"}}
+[18:52:22.998 UTC] GDB status async: download,{section=".data",section-size="16",total-size="2003979"}
+[18:52:23.090 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"      -------------------------------------------------------------------\r\n"}}
+[18:52:23.090 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"                       STM32CubeProgrammer v2.23.0                  \r\n      -------------------------------------------------------------------\r\n\r\n"}}
+[18:52:23.097 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"\r\n\r\n"}}
+[18:52:23.098 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Log output file:   C:\\Users\\angus\\AppData\\Local\\Temp\\STM32CubeProgrammer_a42756.log\r\n"}}
+[18:52:23.142 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"ST-LINK SN  : 002000263433510937363934\r\n"}}
+[18:52:23.142 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"ST-LINK FW  : V3J3M2\r\n"}}
+[18:52:23.143 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Board       : STM32H745I-DK\r\n"}}
+[18:52:23.143 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Voltage     : 3.29V\r\n"}}
+[18:52:23.151 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"SWD freq    : 8000 KHz\r\n"}}
+[18:52:23.151 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Connect mode: Under Reset\r\nReset mode  : Hardware reset\r\n"}}
+[18:52:23.152 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Device ID   : 0x450\r\n"}}
+[18:52:23.153 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Revision ID : Rev V\r\n"}}
+[18:52:23.178 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Device name : STM32H7xx\r\n"}}
+[18:52:23.178 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"NVM size    : 2 MBytes\r\n"}}
+[18:52:23.178 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Device type : MCU\r\n"}}
+[18:52:23.178 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Device CPU  : Cortex-M7/M4\r\n"}}
+[18:52:23.179 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"BL Version  : 0x91\r\n"}}
+[18:52:23.181 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"\r\n"}}
+[18:52:23.187 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"\r\n\r\nOpening and parsing file: ST-LINK_GDB_server_a42756.srec\r\n"}}
+[18:52:23.187 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"\r\n\r\nMemory Programming ...\r\n"}}
+[18:52:23.187 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"  File          : ST-LINK_GDB_server_a42756.srec\r\n"}}
+[18:52:23.188 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"  Size          : 4.19 KB \r\n"}}
+[18:52:23.188 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"  Address       : 0x08100000\r\n\r\n\r\n"}}
+[18:52:23.188 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Erasing memory corresponding to segment 0:\r\n"}}
+[18:52:23.203 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Erasing internal memory sector 8\r\n"}}
+[18:52:24.080 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Download in Progress:\r\n"}}
+[18:52:24.129 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"\r\n\r\nFile download complete\r\n"}}
+[18:52:24.129 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Time elapsed during download operation: 00:00:00.941\r\n"}}
+[18:52:24.159 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"ST-LINK firmware update available. Upgrade the ST-LINK firmware using the upgrade tool.\r\n"}}
+[18:52:24.190 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Start address 0x08100fe4, load size 4292\n"}}
+[18:52:24.191 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Transfer rate: 3 KB/sec, 715 bytes/write.\n"}}
+[18:52:24.192 UTC] GDB result: 7 done
+[18:52:24.192 UTC] From Debug Session: Step register post programming
+[18:52:24.193 UTC] GDB command: 8 set *(int *)0xE000ED14=*(int *)0xE000ED14|0x10
+[18:52:24.214 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"set *(int *)0xE000ED14=*(int *)0xE000ED14|0x10\n"}}
+[18:52:24.221 UTC] GDB notify async: memory-changed,thread-group="i1",addr="0xe000ed14",len="0x4"
+[18:52:24.224 UTC] GDB result: 8 done
+[18:52:24.224 UTC] GDB command: 9 set *(int *)0xE000EDFC=*(int *)0xE000EDFC|0x7f0
+[18:52:24.246 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"set *(int *)0xE000EDFC=*(int *)0xE000EDFC|0x7f0\n"}}
+[18:52:24.247 UTC] GDB notify async: memory-changed,thread-group="i1",addr="0xe000edfc",len="0x4"
+[18:52:24.251 UTC] GDB result: 9 done
+[18:52:24.251 UTC] GDB command: 10 set *(unsigned int *)0x5c001004|=0x600000
+[18:52:24.262 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"set *(unsigned int *)0x5c001004|=0x600000\n"}}
+[18:52:24.263 UTC] GDB notify async: memory-changed,thread-group="i1",addr="0x5c001004",len="0x4"
+[18:52:24.267 UTC] GDB result: 10 done
+[18:52:24.267 UTC] GDB command: 11 set *(unsigned int *)0x5c001004|=0x3f
+[18:52:24.278 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"set *(unsigned int *)0x5c001004|=0x3f\n"}}
+[18:52:24.280 UTC] GDB notify async: memory-changed,thread-group="i1",addr="0x5c001004",len="0x4"
+[18:52:24.283 UTC] GDB result: 11 done
+[18:52:24.283 UTC] GDB command: 12 set *(unsigned int *)0x5c001038|=0x40
+[18:52:24.293 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"set *(unsigned int *)0x5c001038|=0x40\n"}}
+[18:52:24.297 UTC] GDB notify async: memory-changed,thread-group="i1",addr="0x5c001038",len="0x4"
+[18:52:24.303 UTC] GDB result: 12 done
+[18:52:24.304 UTC] GDB command: 13 set *(unsigned int *)0x5c001040|=0x800
+[18:52:24.325 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"set *(unsigned int *)0x5c001040|=0x800\n"}}
+[18:52:24.327 UTC] GDB notify async: memory-changed,thread-group="i1",addr="0x5c001040",len="0x4"
+[18:52:24.330 UTC] GDB result: 13 done
+[18:52:24.330 UTC] GDB command: 14 set *(unsigned int *)0x5c001058|=0xc0000
+[18:52:24.341 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"set *(unsigned int *)0x5c001058|=0xc0000\n"}}
+[18:52:24.343 UTC] GDB notify async: memory-changed,thread-group="i1",addr="0x5c001058",len="0x4"
+[18:52:24.346 UTC] GDB result: 14 done
+[18:52:24.347 UTC] From Debug Session: Step pre run commands
+[18:52:24.347 UTC] From Debug Session: Step start gdb client for live watch (ST-Link adapter)
+[18:52:24.449 UTC] GDB notify async: thread-group-added,id="i1"
+[18:52:24.449 UTC] GDB command: 0 -gdb-set non-stop off
+[18:52:24.449 UTC] GDB result: 0 done
+[18:52:24.449 UTC] GDB command: 1 -gdb-set mi-async on
+[18:52:24.468 UTC] GDB result: 1 done
+[18:52:24.468 UTC] GDB command: 2 interpreter-exec console "set stack-cache off"
+[18:52:24.484 UTC] GDB notify async: cmd-param-changed,param="stack-cache",value="off"
+[18:52:24.485 UTC] GDB result: 2 done
+[18:52:24.485 UTC] GDB command: 3 interpreter-exec console "set remote interrupt-on-connect off"
+[18:52:24.500 UTC] GDB result: 3 done
+[18:52:24.500 UTC] From Debug Session: Step load symbols for live watch (ST-Link adapter)
+[18:52:24.500 UTC] GDB command: 4 -enable-pretty-printing
+[18:52:24.516 UTC] GDB result: 4 done
+[18:52:24.516 UTC] From Debug Session: Step load symbols C:\Users\angus\OneDrive\Our Files\Coding Interview\Practice\CM4\build\Practice_CM4.elf (STLink adapter)
+[18:52:24.516 UTC] GDB command: 5 add-symbol-file "C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf" 
+[18:52:24.534 UTC] GDB result: 5 done
+[18:52:24.534 UTC] From Debug Session: Step connect to target for live watch (ST-Link adapter)
+[18:52:24.535 UTC] GDB command: 6 -target-select remote 127.0.0.1:61237
+[18:52:24.548 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Debugger connected\r\n"}}
+[18:52:24.548 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"Waiting for debugger connection...\r\n"}}
+[18:52:24.565 UTC] GDB notify async: thread-group-started,id="i1",pid="42000"
+[18:52:24.565 UTC] GDB notify async: thread-created,id="1",group-id="i1"
+[18:52:24.572 UTC] GDB exec async: stopped,frame={addr="0x08100fe4",func="Reset_Handler",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM4/Core/Startup\\startup_stm32h745xx_CM4.s",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\Core\\Startup\\startup_stm32h745xx_CM4.s",line="61",arch="arm"},thread-id="1",stopped-threads="all",core="0"
+[18:52:24.572 UTC] GDB result: 6 connected
+[18:52:24.572 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"console","output":"connected to remote target 127.0.0.1:61237"}}
+[18:52:24.573 UTC] To client: {"seq":0,"type":"event","event":"liveWatchStatus","body":{"enabled":true}}
+[18:52:24.573 UTC] From Debug Session: Step initialized request
+[18:52:24.573 UTC] To client: {"seq":0,"type":"event","event":"initialized"}
+[18:52:24.573 UTC] To client: {"seq":0,"type":"response","request_seq":2,"command":"launch","success":true}
+[18:52:24.573 UTC] To client: {"seq":0,"type":"event","event":"STDebugConfiguration","body":{"args":{"type":"stlinkgdbtarget","request":"launch","name":"STM32: Flash Cortex-M4","origin":"snippet","cwd":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice","preLaunchTask":"Wait for ST-Link","preBuild":"${command:st-stm32-ide-debug-launch.build}","gdb":"C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gdb.EXE","deviceName":"STM32H745XIH3","deviceCore":"Cortex-M4","runEntry":"main","verbose":true,"logFile":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice/gdbClient_CM4_log.txt","serverExe":"ST-LINK_gdbserver.exe","serverHost":"127.0.0.1","serverPort":"61237","serverPendingHaltTimeout":"5","serverCwd":"C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin","serverCubeProgPath":"C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin","serverHaltAllCores":false,"imagesAndSymbols":[{"imageFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf","symbolFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf"}],"__configurationTarget":6,"__sessionId":"00c879ba-6311-4841-9993-74c94ca098d0","__pid":23580,"__initialConfig":{"type":"stlinkgdbtarget","request":"launch","name":"STM32: Flash Cortex-M4","origin":"snippet","cwd":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice","preLaunchTask":"Wait for ST-Link","preBuild":"${command:st-stm32-ide-debug-launch.build}","gdb":"C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gdb.EXE","deviceName":"STM32H745XIH3","deviceCore":"Cortex-M4","runEntry":"main","verbose":true,"logFile":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice/gdbClient_CM4_log.txt","serverExe":"ST-LINK_gdbserver.exe","serverHost":"127.0.0.1","serverPort":"61237","serverPendingHaltTimeout":"5","serverCwd":"C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin","serverCubeProgPath":"C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin","serverHaltAllCores":false,"imagesAndSymbols":[{"imageFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf","symbolFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf"}],"__configurationTarget":6,"__sessionId":"00c879ba-6311-4841-9993-74c94ca098d0","__pid":23580},"deviceTrustzone":"TZ-disabled","svdPath":"C:\\Users\\angus\\AppData\\Local\\stm32cube\\packs\\STMicroelectronics\\stm32h7xx_dfp\\1.3.0\\SVD\\STM32H745_CM4.svd","serverApID":"0","quickReset":["monitor reset","tbreak main","continue"],"serverReset":"Connect under reset","serverInterface":"SWD","serverInterfaceFrequency":"Auto","serverShared":false,"openGdbConsole":false,"faultDivByZero":true,"faultUnalignedAccess":false,"faultHaltOnException":true,"deviceDebugInLowPower":true,"deviceStopWDGOnHalt":true}}}
+[18:52:24.580 UTC] From client: adapter/getDebugConfResolved(undefined)
+[18:52:24.580 UTC] To client: {"seq":0,"type":"response","request_seq":3,"command":"adapter/getDebugConfResolved","success":true,"body":{"type":"stlinkgdbtarget","request":"launch","name":"STM32: Flash Cortex-M4","origin":"snippet","cwd":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice","preLaunchTask":"Wait for ST-Link","preBuild":"${command:st-stm32-ide-debug-launch.build}","gdb":"C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gdb.EXE","deviceName":"STM32H745XIH3","deviceCore":"Cortex-M4","runEntry":"main","verbose":true,"logFile":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice/gdbClient_CM4_log.txt","serverExe":"ST-LINK_gdbserver.exe","serverHost":"127.0.0.1","serverPort":"61237","serverPendingHaltTimeout":"5","serverCwd":"C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin","serverCubeProgPath":"C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin","serverHaltAllCores":false,"imagesAndSymbols":[{"imageFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf","symbolFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf"}],"__configurationTarget":6,"__sessionId":"00c879ba-6311-4841-9993-74c94ca098d0","__pid":23580,"__initialConfig":{"type":"stlinkgdbtarget","request":"launch","name":"STM32: Flash Cortex-M4","origin":"snippet","cwd":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice","preLaunchTask":"Wait for ST-Link","preBuild":"${command:st-stm32-ide-debug-launch.build}","gdb":"C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gdb.EXE","deviceName":"STM32H745XIH3","deviceCore":"Cortex-M4","runEntry":"main","verbose":true,"logFile":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice/gdbClient_CM4_log.txt","serverExe":"ST-LINK_gdbserver.exe","serverHost":"127.0.0.1","serverPort":"61237","serverPendingHaltTimeout":"5","serverCwd":"C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin","serverCubeProgPath":"C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin","serverHaltAllCores":false,"imagesAndSymbols":[{"imageFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf","symbolFileName":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\build\\Practice_CM4.elf"}],"__configurationTarget":6,"__sessionId":"00c879ba-6311-4841-9993-74c94ca098d0","__pid":23580},"deviceTrustzone":"TZ-disabled","svdPath":"C:\\Users\\angus\\AppData\\Local\\stm32cube\\packs\\STMicroelectronics\\stm32h7xx_dfp\\1.3.0\\SVD\\STM32H745_CM4.svd","serverApID":"0","quickReset":["monitor reset","tbreak main","continue"],"serverReset":"Connect under reset","serverInterface":"SWD","serverInterfaceFrequency":"Auto","serverShared":false,"openGdbConsole":false,"faultDivByZero":true,"faultUnalignedAccess":false,"faultHaltOnException":true,"deviceDebugInLowPower":true,"deviceStopWDGOnHalt":true}}
+[18:52:24.581 UTC] From client: setFunctionBreakpoints({"breakpoints":[]})
+[18:52:24.582 UTC] GDB command: 15 -break-list
+[18:52:24.592 UTC] GDB result: 15 done,BreakpointTable={nr_rows="1",nr_cols="6",hdr=[{width="7",alignment="-1",col_name="number",colhdr="Num"},{width="14",alignment="-1",col_name="type",colhdr="Type"},{width="4",alignment="-1",col_name="disp",colhdr="Disp"},{width="3",alignment="-1",col_name="enabled",colhdr="Enb"},{width="10",alignment="-1",col_name="addr",colhdr="Address"},{width="40",alignment="2",col_name="what",colhdr="What"}],body=[bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x08100cda",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM4/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\Core\\Src\\main.c",line="152",thread-groups=["i1"],times="0",original-location="main"}]}
+[18:52:24.593 UTC] To client: {"seq":0,"type":"response","request_seq":4,"command":"setFunctionBreakpoints","success":true,"body":{"breakpoints":[]}}
+[18:52:24.630 UTC] From client: configurationDone(undefined)
+[18:52:24.630 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"console","output":"\nIn the Debug Console view you can interact directly with GDB.\nTo display the value of an expression, type that expression which can reference\nvariables that are in scope. For example type '2 + 3' or the name of a variable.\nArbitrary commands can be sent to GDB by prefixing the input with a '>',\nfor example type '>show version' or '>help'.\n\n"}}
+[18:52:24.630 UTC] GDB command: 16 -exec-continue
+[18:52:24.641 UTC] GDB result: 16 running
+[18:52:24.641 UTC] GDB exec async: running,thread-id="all"
+[18:52:24.641 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:52:24.641 UTC] To client: {"seq":0,"type":"response","request_seq":5,"command":"configurationDone","success":true}
+[18:52:24.709 UTC] GDB notify async: breakpoint-modified,bkpt={number="1",type="breakpoint",disp="del",enabled="y",addr="0x08100cda",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM4/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\Core\\Src\\main.c",line="152",thread-groups=["i1"],times="1",original-location="main"}
+[18:52:24.712 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"\n"}}
+[18:52:24.712 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"Temporary breakpoint 1, main () at C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM4/Core/Src/main.c:152\n"}}
+[18:52:24.712 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"stdout","output":"152\t  HAL_Init();\n"}}
+[18:52:24.712 UTC] GDB exec async: stopped,reason="breakpoint-hit",disp="del",bkptno="1",frame={addr="0x08100cda",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM4/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\Core\\Src\\main.c",line="152",arch="armv7e-m"},thread-id="1",stopped-threads="all",core="0"
+[18:52:24.713 UTC] To client: {"seq":0,"type":"event","event":"stopped","body":{"reason":"breakpoint","allThreadsStopped":true,"threadId":1}}
+[18:52:24.713 UTC] GDB notify async: breakpoint-deleted,id="1"
+[18:52:24.785 UTC] From client: threads(undefined)
+[18:52:24.786 UTC] GDB command: 17 -thread-info
+[18:52:24.799 UTC] GDB result: 17 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x08100cda",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM4/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\Core\\Src\\main.c",line="152",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:52:24.800 UTC] To client: {"seq":0,"type":"response","request_seq":6,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:52:24.826 UTC] From client: threads(undefined)
+[18:52:24.826 UTC] GDB command: 18 -thread-info
+[18:52:24.830 UTC] GDB result: 18 done,threads=[{id="1",target-id="Thread 1",name="main",frame={level="0",addr="0x08100cda",func="main",args=[],file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM4/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\Core\\Src\\main.c",line="152",arch="armv7e-m"},state="stopped",core="0"}],current-thread-id="1"
+[18:52:24.831 UTC] To client: {"seq":0,"type":"response","request_seq":7,"command":"threads","success":true,"body":{"threads":[{"id":1,"name":"main","running":false}]}}
+[18:52:24.836 UTC] From client: stackTrace({"threadId":1,"startFrame":0,"levels":20})
+[18:52:24.837 UTC] GDB command: 19 -stack-info-depth --thread 1 100
+[18:52:24.846 UTC] GDB result: 19 done,depth="1"
+[18:52:24.847 UTC] GDB command: 20 -stack-list-frames --thread 1 0 0
+[18:52:24.851 UTC] GDB result: 20 done,stack=[frame={level="0",addr="0x08100cda",func="main",file="C:/Users/angus/OneDrive/Our Files/Coding Interview/Practice/CM4/Core/Src/main.c",fullname="C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\Core\\Src\\main.c",line="152",arch="armv7e-m"}]
+[18:52:24.852 UTC] To client: {"seq":0,"type":"response","request_seq":8,"command":"stackTrace","success":true,"body":{"stackFrames":[{"id":1000,"source":{"name":"main.c","path":"C:\\Users\\angus\\OneDrive\\Our Files\\Coding Interview\\Practice\\CM4\\Core\\Src\\main.c","sourceReference":0},"line":152,"column":0,"name":"main","instructionPointerReference":"0x08100cda"}],"totalFrames":1}}
+[18:52:25.279 UTC] From client: scopes({"frameId":1000})
+[18:52:25.279 UTC] To client: {"seq":0,"type":"response","request_seq":9,"command":"scopes","success":true,"body":{"scopes":[{"name":"Local","variablesReference":1000,"expensive":false},{"name":"Registers","variablesReference":1001,"expensive":true}]}}
+[18:52:25.282 UTC] From client: variables({"variablesReference":1000})
+[18:52:25.282 UTC] GDB command: 21 -stack-info-depth 100
+[18:52:25.293 UTC] GDB result: 21 done,depth="1"
+[18:52:25.293 UTC] GDB command: 22 -stack-list-variables --thread 1 --frame 0 --simple-values
+[18:52:25.310 UTC] GDB result: 22 done,variables=[]
+[18:52:25.310 UTC] To client: {"seq":0,"type":"response","request_seq":10,"command":"variables","success":true,"body":{"variables":[]}}
+[18:52:45.512 UTC] From client: continue({"threadId":1})
+[18:52:45.512 UTC] GDB command: 23 -exec-continue --thread 1
+[18:52:45.521 UTC] GDB result: 23 running
+[18:52:45.521 UTC] GDB exec async: running,thread-id="all"
+[18:52:45.521 UTC] To client: {"seq":0,"type":"event","event":"continued","body":{"threadId":1,"allThreadsContinued":true}}
+[18:52:45.521 UTC] To client: {"seq":0,"type":"response","request_seq":11,"command":"continue","success":true,"body":{"allThreadsContinued":true}}
+[18:52:52.251 UTC] From client: disconnect({"restart":false})
+[18:52:52.251 UTC] GDB command: 24 -gdb-exit
+[18:52:52.259 UTC] GDB result: 24 exit
+[18:52:52.263 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"C:\\ST\\STM32CubeCLT_1.22.0\\STLink-gdb-server\\bin\\ST-LINK_gdbserver.exe is killed by signal SIGTERM"}}
+[18:52:52.263 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"server","output":"gdbserver stopped"}}
+[18:52:52.263 UTC] To client: {"seq":0,"type":"response","request_seq":12,"command":"disconnect","success":true}
+[18:52:52.264 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"Cannot execute this command while the target is running.\n"}}
+[18:52:52.264 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"Use the \"interrupt\" command to stop the target\n"}}
+[18:52:52.264 UTC] To client: {"seq":0,"type":"event","event":"output","body":{"category":"log","output":"and then try again.\n"}}

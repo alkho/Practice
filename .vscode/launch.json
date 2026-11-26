@@ -1,0 +1,159 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "name": "STM32: Flash/Debug Cortex-M7",
+            "origin": "snippet",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "Wait for ST-Link",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "gdb": "${command:st-stm32-ide-debug-launch.get-gdb-executable}",
+            "deviceName": "STM32H745XIH3",
+            "deviceCore": "Cortex-M7",
+            "runEntry": "main",
+            "verbose": true,
+            "openGdbConsole": true,
+            "logFile": "${workspaceFolder}/gdbClient_log.txt",
+            "serverExe": "ST-LINK_gdbserver.exe",
+            "serverHost": "127.0.0.1",
+            "serverPort": "61234",
+            "serverPendingHaltTimeout": "5",
+            "serverCwd": "C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin",
+            "serverCubeProgPath": "C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}\\CM7\\build\\Practice_CM7.elf",
+                    "symbolFileName": "${workspaceFolder}\\CM7\\build\\Practice_CM7.elf"
+                }
+            ]
+        },
+        {
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "name": "STM32: Flash/Debug Cortex-M4",
+            "origin": "snippet",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "Wait for ST-Link",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "gdb": "${command:st-stm32-ide-debug-launch.get-gdb-executable}",
+            "deviceName": "STM32H745XIH3",
+            "deviceCore": "Cortex-M4",
+            "runEntry": "main",
+            "verbose": true,
+            "openGdbConsole": true,
+            "logFile": "${workspaceFolder}/gdbClient_log.txt",
+            "serverExe": "ST-LINK_gdbserver.exe",
+            "serverHost": "127.0.0.1",
+            "serverPort": "61235",
+            "serverPendingHaltTimeout": "5",
+            "serverCwd": "C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin",
+            "serverCubeProgPath": "C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}\\CM4\\build\\Practice_CM4.elf",
+                    "symbolFileName": "${workspaceFolder}\\CM4\\build\\Practice_CM4.elf"
+                }
+            ]
+        },
+        {
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "name": "STM32: Flash Cortex-M7",
+            "origin": "snippet",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "Wait for ST-Link",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "gdb": "${command:st-stm32-ide-debug-launch.get-gdb-executable}",
+            "deviceName": "STM32H745XIH3",
+            "deviceCore": "Cortex-M7",
+            "runEntry": "main",
+            "verbose": true,
+            "logFile": "${workspaceFolder}/gdbClient_CM7_log.txt",
+            "serverExe": "ST-LINK_gdbserver.exe",
+            "serverHost": "127.0.0.1",
+            "serverPort": "61236",
+            "serverPendingHaltTimeout": "5",
+            "serverCwd": "C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin",
+            "serverCubeProgPath": "C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin",
+            "serverHaltAllCores": false,
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}\\CM7\\build\\Practice_CM7.elf",
+                    "symbolFileName": "${workspaceFolder}\\CM7\\build\\Practice_CM7.elf"
+                }
+            ]
+        },
+        {
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "name": "STM32: Flash Cortex-M4",
+            "origin": "snippet",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "Wait for ST-Link",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "gdb": "${command:st-stm32-ide-debug-launch.get-gdb-executable}",
+            "deviceName": "STM32H745XIH3",
+            "deviceCore": "Cortex-M4",
+            "runEntry": "main",
+            "verbose": true,
+            "logFile": "${workspaceFolder}/gdbClient_CM4_log.txt",
+            "serverExe": "ST-LINK_gdbserver.exe",
+            "serverHost": "127.0.0.1",
+            "serverPort": "61237",
+            "serverPendingHaltTimeout": "5",
+            "serverCwd": "C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin",
+            "serverCubeProgPath": "C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin",
+            "serverHaltAllCores": false,
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}\\CM4\\build\\Practice_CM4.elf",
+                    "symbolFileName": "${workspaceFolder}\\CM4\\build\\Practice_CM4.elf"
+                }
+            ]
+        },
+        {
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "name": "STM32: Flash Both",
+            "origin": "snippet",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "Wait for ST-Link",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "gdb": "${command:st-stm32-ide-debug-launch.get-gdb-executable}",
+            "deviceName": "STM32H745XIH3",
+            "deviceCore": "Cortex-M7",
+            "runEntry": "main",
+            "verbose": true,
+            "logFile": "${workspaceFolder}/gdbClient_dual_log.txt",
+            "serverExe": "ST-LINK_gdbserver.exe",
+            "serverHost": "127.0.0.1",
+            "serverPort": "61238",
+            "serverPendingHaltTimeout": "5",
+            "serverCwd": "C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin",
+            "serverCubeProgPath": "C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin",
+            "serverHaltAllCores": true,
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}\\CM7\\build\\Practice_CM7.elf",
+                    "symbolFileName": "${workspaceFolder}\\CM7\\build\\Practice_CM7.elf"
+                },
+                {
+                    "imageFileName": "${workspaceFolder}\\CM4\\build\\Practice_CM4.elf",
+                    "symbolFileName": "${workspaceFolder}\\CM4\\build\\Practice_CM4.elf"
+                }
+            ]
+        }
+    ],
+    "compounds": [
+        {
+            "name": "STM32: Debug Both Cores",
+            "configurations": [
+                "STM32: Flash/Debug Cortex-M7",
+                "STM32: Flash/Debug Cortex-M4"
+            ],
+            "stopAll": true
+        }
+    ]
+}
